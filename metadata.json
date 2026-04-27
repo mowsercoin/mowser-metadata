@@ -1,0 +1,19 @@
+{
+  "name": "Mowser",
+  "symbol": "MOWSER",
+  "description": "Mowser — the priceless puss marching the Moonshot curve. Vintage comic energy, pure meme momentum.",
+  "image": "https://raw.githubusercontent.com/mowsercoin/mowser-metadata/main/logo.png",
+  "external_url": "https://mowser.meme",
+  "attributes": [
+    { "trait_type": "Category", "value": "Meme" },
+    { "trait_type": "Style", "value": "Vintage Comic" }
+  ],
+  "properties": {
+    "files": [
+      {
+        "uri": "https://raw.githubusercontent.com/mowsercoin/mowser-metadata/main/logo.png",
+        "type": "image/png"
+      }
+    ]
+  }
+}
